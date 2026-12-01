@@ -1,0 +1,37 @@
+[
+  {
+    "id": "Q1",
+    "label": "时间",
+    "text": "几点开放",
+    "before": "时间",
+    "after": "时间"
+  },
+  {
+    "id": "Q2",
+    "label": "地点",
+    "text": "服务点在哪",
+    "before": "地点",
+    "after": "时间"
+  },
+  {
+    "id": "Q3",
+    "label": "预约",
+    "text": "能先登记吗",
+    "before": "地点",
+    "after": "预约"
+  },
+  {
+    "id": "Q4",
+    "label": "取消",
+    "text": "撤销登记",
+    "before": "取消",
+    "after": null
+  },
+  {
+    "id": "Q5",
+    "label": "费用",
+    "text": "要花多少钱",
+    "before": "时间",
+    "after": "地点"
+  }
+]
